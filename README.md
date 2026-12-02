@@ -1,5 +1,7 @@
 # St. John of the Cross, The Ascent of Mount Carmel (Lewis–Zimmerman translation)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762089.svg)](https://doi.org/10.5281/zenodo.24762089)
+
 St. John of the Cross's *The Ascent of Mount Carmel* (c. 1580), on the way of the soul to union with God, in David Lewis's translation as revised by Benedict Zimmerman.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com).
@@ -66,7 +68,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762089](https://doi.org/10.5281/zenodo.24762089), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762090](https://doi.org/10.5281/zenodo.24762090)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
